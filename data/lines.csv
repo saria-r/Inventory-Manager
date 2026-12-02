@@ -1,0 +1,4 @@
+Assembly Line 1,ACTIVE,1,12,11,91.7
+Packaging Line,ACTIVE,2,10,8,80.0
+Quality Control,STOPPED,3,6,4,66.7
+Finishing Line,ACTIVE,4,8,7,87.5

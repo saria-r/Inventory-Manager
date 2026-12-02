@@ -1,0 +1,7 @@
+1,Water Pump,40,Nile Pumps Co.,COMPLETED,2026-11-20,Assembly Line 1,100.0
+2,LED Light,120,BrightHome,COMPLETED,2026-11-25,Packaging Line,100.0
+3,Water Pump,15,FarmFlow,COMPLETED,2026-11-28,Quality Control,100.0
+4,Water Pump,25,AquaTech,PENDING,2026-12-10,Assembly Line 1,40.0
+5,LED Light,60,City Lighting,WAITING,2026-12-14,Packaging Line,0.0
+6,LED Light,30,BrightHome,DELAYED,2026-12-05,Packaging Line,20.0
+7,LED Light,10,City Lighting,CANCELLED,2026-12-01,Assembly Line 1,0.0
